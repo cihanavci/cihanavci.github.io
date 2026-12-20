@@ -1,113 +1,56 @@
 <!DOCTYPE html>
-<!--[if IE 8 ]><html class="no-js oldie ie8" lang="en"> <![endif]-->
-<!--[if IE 9 ]><html class="no-js oldie ie9" lang="en"> <![endif]-->
-<!--[if (gte IE 9)|!(IE)]><!--><html class="no-js" lang="en"> <!--<![endif]-->
+<html lang="en">
 <head>
-
-   <!--- basic page needs
-   ================================================== -->
-   <meta charset="utf-8">
-	<meta name="description" content="">
-	<meta name="author" content="">
-
-   <!-- mobile specific metas
-   ================================================== -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-   <!-- Block robots, Google indexing, AI, scraping
-   ================================================== -->
-   <meta name="robots" content="noindex, nofollow, nosnippet, noarchive, noimageindex, nocache">
-   <meta name="googlebot" content="noindex, nofollow, nosnippet, noarchive, noimageindex, nocache">
-   <meta name="bingbot" content="noindex, nofollow, nosnippet, noarchive, noimageindex, nocache">
-   <meta name="yandex" content="none">
-   <meta name="baiduspider" content="none">
-   <meta name="duckduckbot" content="none">
-   <meta name="slurp" content="none">
-
- 	<!-- CSS
-   ================================================== -->
-   <link rel="stylesheet" href="css/base.css">
-   <link rel="stylesheet" href="css/vendor.css">
-   <link rel="stylesheet" href="css/main.css">
-
-   <!-- script
-   ================================================== -->
-	<script src="js/modernizr.js"></script>
-	<script src="js/pace.min.js"></script>
-
-   <!-- favicons
-	================================================== -->
-	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-
-    <!-- Google Fonts - Montserrat
-	================================================== -->
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css?family=Montserrat&amp;subset=latin-ext" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, nosnippet, noarchive, noimageindex, noai, noimageai">
+<title>Cihan Avcı</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; frame-src https://w.soundcloud.com https://bandcamp.com; base-uri 'none'; form-action 'none'">
+<style>
+@font-face { font-family: "Space Grotesk"; font-weight: 300 700; font-display: swap; src: url("fonts/space-grotesk.woff2") format("woff2"); }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #111;
+  font: 16px/1.55 "Space Grotesk", system-ui, sans-serif;
+  color: #000;
+  padding: clamp(1rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+/* fixed layer instead of background-attachment: fixed, which iOS Safari ignores */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url("images/photo.jpg") center 75% / cover no-repeat; }
+@media (max-width: 700px) { body { padding-top: 38vh; } }
+.card {
+  width: min(40rem, 100%);
+  background: #fff;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+nav { display: flex; gap: 1.5rem; margin-bottom: 2rem; }
+a { color: #000; text-decoration: none; border-bottom: 1px solid #000; }
+a:hover, a:focus-visible { color: #b3492c; border-color: #b3492c; }
+h2 { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #000; margin: 2rem 0 0.75rem; }
+iframe { display: block; width: 100%; border: 0; }
+</style>
 </head>
+<body>
+<main class="card">
+  <h1>Cihan Avcı</h1>
+  <nav>
+    <a href="https://soundcloud.com/aras_music">SoundCloud ↗</a>
+    <a href="https://arasmusic.bandcamp.com">Bandcamp ↗</a>
+  </nav>
 
-<body id="top">
+  <h2>Releases</h2>
+  <iframe title="Glimmering Void on Bandcamp" style="height:120px" loading="lazy"
+    src="https://bandcamp.com/EmbeddedPlayer/track=439923969/size=large/bgcol=ffffff/linkcol=000000/tracklist=false/artwork=small/transparent=true/"></iframe>
 
-
-   <!-- home
-   ================================================== -->
-   <section id="home">
-
-   	<div class="overlay"></div>
-
-   	<div class="home-content-table">
-		   <div class="home-content-tablecell">
-		   	<div class="row">
-		   		<div class="col-twelve">
-                    <h3 class="animate-intro"></h3>
-                    <h1 class="more animate-intro">
-                    </h1>
-                </div> <!-- end col-twelve -->
-		   	</div> <!-- end row -->
-		   </div> <!-- end home-content-tablecell -->
-		</div> <!-- end home-content-table -->
-
-
-   </section> <!-- end home -->
-
-
-
-	<!-- footer
-   ================================================== -->
-	<footer>
-   	<div class="footer-bottom">
-
-      	<div class="row">
-
-      		<div class="col-twelve">
-	      		<div class="copyright">
-		         	<span>Design by <a href="http://www.styleshout.com/">styleshout</a></span>
-		         </div>
-	      	</div>
-
-      	</div>
-
-      </div> <!-- end footer-bottom -->
-
-      <div id="go-top">
-		   <a class="smoothscroll" title="Back to Top" href="#top">
-		   	<i class="fa fa-long-arrow-up" aria-hidden="true"></i>
-		   </a>
-		</div>
-   </footer>
-
-   <div id="preloader">
-    	<div id="loader"></div>
-   </div>
-
-   <!-- Java Script
-   ================================================== -->
-   <script src="js/jquery-2.1.3.min.js"></script>
-   <script src="js/plugins.js"></script>
-   <script src="js/main.js"></script>
-
+  <h2>DJ sets</h2>
+  <iframe title="DJ sets on SoundCloud" style="height:450px" loading="lazy"
+    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/aras_music/sets/sets&color=%23000000&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false&visual=false"></iframe>
+</main>
 </body>
-
 </html>
